@@ -1,6 +1,6 @@
-# TorreyaAtlas RNA-seq Workflow
+# TorreyaBase RNA-seq Workflow
 
-This repository provides the Docker image and instructions for running the RNA-seq processing workflow used in TorreyaAtlas. The workflow is managed by Snakemake and includes read quality control, read filtering, reference-genome alignment, expression quantification, and differential expression analysis. All required software and workflow scripts are included in the Docker image. Users only need to prepare the input files and edit the configuration files.
+This repository provides the Docker image and instructions for running the RNA-seq processing workflow used in TorreyaBase. The workflow is managed by Snakemake and includes read quality control, read filtering, reference-genome alignment, expression quantification, and differential expression analysis. All required software and workflow scripts are included in the Docker image. Users only need to prepare the input files and edit the configuration files.
 
 ## 1. Load the Docker image
 
