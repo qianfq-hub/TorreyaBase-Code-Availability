@@ -35,7 +35,7 @@ sed 's/^>Tgra_ptg/>Tgra_PTG/' \
 
 # Generate the per-transcript assessments and summaries for all three versions.
 bash "$CODE/run_ORF_validation.sh" \
-  "$DATA/NC/Tgra.chr.gff"        "$DATA/NC/Tgra.chr.cds" \
+  "$DATA/NC/Tgra.chr.gff"        "$DATA/NC/Tgra.nc_chr.cds" \
   "$DATA/NCC/Tgra_ncc.gff"       "$OUT/NCC.cds.idmatched.fa" \
   "$DATA/TGA_V5.1/TGA_V5.1.Chr.gff3" "$DATA/TGA_V5.1/TGA_V5.1.cds.fa" \
   "$OUT/results"

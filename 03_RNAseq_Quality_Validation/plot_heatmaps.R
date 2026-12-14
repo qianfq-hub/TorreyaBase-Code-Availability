@@ -17,7 +17,7 @@ dataset_order <- c(
   "TG_TREAT_N_GR24", "TG_STRESS_DROUGHT", "TG_COMP_TAXACEAE"
 )
 dataset_titles <- c(
-  "Microspore / pollen", "Megaspore development", "Fruit development",
+  "Microspore / pollen", "Megaspore development", "Seed kernel development",
   "Tissue panel", "Yellow / green leaves", "Aril development (DASP)",
   "Nitrogen / GR24", "Drought", "Comparative-study samples"
 )

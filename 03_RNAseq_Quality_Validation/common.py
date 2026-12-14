@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 ORDER = ["TG_DEV_MICROSPORE", "TG_DEV_MEGASPORE", "TG_DEV_FRUIT",
          "TG_TISSUE_PANEL", "TG_PHENO_YELLOW_GREEN", "TG_TREAT_ETHYLENE",
          "TG_TREAT_N_GR24", "TG_STRESS_DROUGHT", "TG_COMP_TAXACEAE"]
-TITLES = ["Microspore / pollen", "Megaspore development", "Fruit development",
+TITLES = ["Microspore / pollen", "Megaspore development", "Seed kernel development",
           "Tissue panel", "Yellow / green leaves", "Aril development (DASP)",
           "Nitrogen / GR24", "Drought", "Comparative-study samples"]
 LABEL = dict(zip(ORDER, TITLES))
