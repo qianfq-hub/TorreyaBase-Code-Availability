@@ -63,20 +63,13 @@ Details of the output files and their interpretation are provided in the module-
 
 ## Related Resources
 
-**TorreyaBase:** [Database URL]
-
-**Data repository:** [Data repository DOI or URL]
-
-**Associated publication:** [Publication DOI]
-
-These links will be updated upon public release.
+- [TorreyaBase database](https://www.gymnogenomics.org.cn/TorreyaBase/)
+- **Companion dataset:** TorreyaBase: Genomic, transcriptomic and metabolomic resources for *Torreya grandis*. Figshare (reserved DOI: `10.6084/m9.figshare.35183113`).
 
 ## Citation
 
-If you use the workflows or scripts provided in this repository, please cite the corresponding TorreyaBase publication and the archived code release.
-
-**Code archive DOI:** [Zenodo DOI]
+If you use these workflows or scripts, cite the [TorreyaBase code repository](https://github.com/qianfq-hub/TorreyaBase-Code-Availability) and include the commit hash of the version you used. If you also use the companion dataset, cite its Figshare record separately.
 
 ## License
 
-License information will be provided with the public repository release.
+No repository-wide license has been specified. Third-party software is subject to its respective licenses.
