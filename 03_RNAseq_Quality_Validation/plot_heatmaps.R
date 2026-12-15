@@ -12,13 +12,13 @@ if (!file.exists(meta_file)) stop("Sample metadata not found: ", meta_file)
 dir.create(work, recursive = TRUE, showWarnings = FALSE)
 
 dataset_order <- c(
-  "TG_DEV_MICROSPORE", "TG_DEV_MEGASPORE", "TG_DEV_FRUIT",
+  "TG_DEV_MICROSPORE", "TG_DEV_MEGASPORE", "TG_DEV_SEED_KERNEL",
   "TG_TISSUE_PANEL", "TG_PHENO_YELLOW_GREEN", "TG_TREAT_ETHYLENE",
   "TG_TREAT_N_GR24", "TG_STRESS_DROUGHT", "TG_COMP_TAXACEAE"
 )
 dataset_titles <- c(
-  "Microspore / pollen", "Megaspore development", "Seed kernel development",
-  "Tissue panel", "Yellow / green leaves", "Aril development (DASP)",
+  "Male cone / pollen", "Female cone development", "Seed kernel development",
+  "Tissue panel", "Yellow / green leaves", "Ethylene treatment",
   "Nitrogen / GR24", "Drought", "Comparative-study samples"
 )
 names(dataset_titles) <- dataset_order
@@ -32,7 +32,6 @@ stopifnot(!anyNA(meta$dataset_id), identical(rownames(meta), colnames(tpm)))
 
 condition_label <- function(x) {
   x <- as.character(x)
-  x[x == "User-confirmed replicate group"] <- "Replicate group"
   x
 }
 

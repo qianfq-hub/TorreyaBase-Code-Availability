@@ -1,4 +1,4 @@
-"""Main C/E and the nine Supplementary S2 experiment-level PCA panels."""
+"""Global PCA (Fig. 4d), detected genes (Fig. 4e), and PCA by dataset (Supplementary Fig. S4)."""
 import argparse
 import numpy as np
 import matplotlib.pyplot as plt
@@ -51,7 +51,6 @@ def main():
         for j, key in enumerate(keys):
             ix = np.where(m.Condition_key.to_numpy() == key)[0]
             label = str(m.iloc[ix[0]].Condition)
-            if label == "User-confirmed replicate group": label = "Replicate group"
             ax.scatter(xy[ix, 0], xy[ix, 1], c=[cmap(j % 20)], s=48,
                        label=f"{label} (n={len(ix)})", edgecolors="white", linewidths=.5)
         ax.set(xlabel=f"PC1 ({pct[0]:.1f}%)", ylabel=f"PC2 ({pct[1]:.1f}%)",

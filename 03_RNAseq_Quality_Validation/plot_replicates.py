@@ -1,4 +1,4 @@
-"""Main D: within-condition Pearson agreement, computed from TPM and metadata."""
+"""Pairwise Pearson correlations between biological replicates within each condition (Fig. 4c)."""
 import argparse
 import itertools
 import re
@@ -11,8 +11,7 @@ def natural(value):
     return [int(x) if x.isdigit() else x.lower() for x in re.split(r"(\d+)", str(value))]
 
 def short_condition(value, n):
-    replacements = {"User-confirmed replicate group": "Replicate group",
-                    "Yellow leaf / Mutant": "Yellow leaf (mutant)",
+    replacements = {"Yellow leaf / Mutant": "Yellow leaf (mutant)",
                     "Green leaf / Wild type": "Green leaf (wild type)",
                     "Nitrogen deposition + GR24 / 24 h": "N + GR24, 24 h",
                     "Nitrogen deposition + GR24 / 72 h": "N + GR24, 72 h",

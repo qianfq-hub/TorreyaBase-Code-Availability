@@ -6,11 +6,11 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-ORDER = ["TG_DEV_MICROSPORE", "TG_DEV_MEGASPORE", "TG_DEV_FRUIT",
+ORDER = ["TG_DEV_MICROSPORE", "TG_DEV_MEGASPORE", "TG_DEV_SEED_KERNEL",
          "TG_TISSUE_PANEL", "TG_PHENO_YELLOW_GREEN", "TG_TREAT_ETHYLENE",
          "TG_TREAT_N_GR24", "TG_STRESS_DROUGHT", "TG_COMP_TAXACEAE"]
-TITLES = ["Microspore / pollen", "Megaspore development", "Seed kernel development",
-          "Tissue panel", "Yellow / green leaves", "Aril development (DASP)",
+TITLES = ["Male cone / pollen", "Female cone development", "Seed kernel development",
+          "Tissue panel", "Yellow / green leaves", "Ethylene treatment",
           "Nitrogen / GR24", "Drought", "Comparative-study samples"]
 LABEL = dict(zip(ORDER, TITLES))
 COLORS = dict(zip(ORDER, ["#307AA1", "#B87942", "#4B8D73", "#8C71A8",

@@ -1,0 +1,115 @@
+expression_column	dataset_id	Condition	Condition_key
+HF1_1	TG_DEV_MICROSPORE	Pollen	Condition=Pollen; tissue=Pollen; sex=Male
+HF1_2	TG_DEV_MICROSPORE	Pollen	Condition=Pollen; tissue=Pollen; sex=Male
+HF1_3	TG_DEV_MICROSPORE	Pollen	Condition=Pollen; tissue=Pollen; sex=Male
+SRR13307831	TG_PHENO_YELLOW_GREEN	Yellow leaf / Mutant	Condition=Yellow leaf / Mutant; tissue=Yellow leaf; condition=Mutant; cultivar=Merrillii; age=2 years
+SRR13307832	TG_PHENO_YELLOW_GREEN	Yellow leaf / Mutant	Condition=Yellow leaf / Mutant; tissue=Yellow leaf; condition=Mutant; cultivar=Merrillii; age=2 years
+SRR13307833	TG_PHENO_YELLOW_GREEN	Green leaf / Wild type	Condition=Green leaf / Wild type; tissue=Green leaf; condition=Wild type; cultivar=Merrillii; age=2 years
+SRR13307834	TG_PHENO_YELLOW_GREEN	Green leaf / Wild type	Condition=Green leaf / Wild type; tissue=Green leaf; condition=Wild type; cultivar=Merrillii; age=2 years
+SRR13307835	TG_PHENO_YELLOW_GREEN	Green leaf / Wild type	Condition=Green leaf / Wild type; tissue=Green leaf; condition=Wild type; cultivar=Merrillii; age=2 years
+SRR13307836	TG_PHENO_YELLOW_GREEN	Yellow leaf / Mutant	Condition=Yellow leaf / Mutant; tissue=Yellow leaf; condition=Mutant; cultivar=Merrillii; age=2 years
+SRR16069247	TG_TREAT_ETHYLENE	141 DASP	Condition=141 DASP; tissue=Fruit/aril; treatment=141DASP-3
+SRR16069248	TG_TREAT_ETHYLENE	141 DASP	Condition=141 DASP; tissue=Fruit/aril; treatment=141DASP-3
+SRR16069249	TG_TREAT_ETHYLENE	141 DASP	Condition=141 DASP; tissue=Fruit/aril; treatment=141DASP-3
+SRR16069250	TG_TREAT_ETHYLENE	96 DASP	Condition=96 DASP; tissue=Fruit/aril; treatment=96DASP-3
+SRR16069251	TG_TREAT_ETHYLENE	96 DASP	Condition=96 DASP; tissue=Fruit/aril; treatment=96DASP-3
+SRR16069252	TG_TREAT_ETHYLENE	96 DASP	Condition=96 DASP; tissue=Fruit/aril; treatment=96DASP-3
+SRR18320943	TG_TREAT_N_GR24	Control	Condition=Control; tissue=Leaf; condition=Control; cultivar=Merrillii; age=one year
+SRR18320944	TG_TREAT_N_GR24	Nitrogen deposition + GR24 / 72 h	Condition=Nitrogen deposition + GR24 / 72 h; tissue=Leaf; treatment=Nitrogen deposition + GR24; time_point=72 h; cultivar=Merrillii; age=one year
+SRR18320945	TG_TREAT_N_GR24	Nitrogen deposition / 24 h	Condition=Nitrogen deposition / 24 h; tissue=Leaf; treatment=Nitrogen deposition; time_point=24 h; cultivar=Merrillii; age=one year
+SRR18320946	TG_TREAT_N_GR24	Nitrogen deposition / 24 h	Condition=Nitrogen deposition / 24 h; tissue=Leaf; treatment=Nitrogen deposition; time_point=24 h; cultivar=Merrillii; age=one year
+SRR18320947	TG_TREAT_N_GR24	Nitrogen deposition / 24 h	Condition=Nitrogen deposition / 24 h; tissue=Leaf; treatment=Nitrogen deposition; time_point=24 h; cultivar=Merrillii; age=one year
+SRR18320948	TG_TREAT_N_GR24	GR24 / 24 h	Condition=GR24 / 24 h; tissue=Leaf; treatment=GR24; time_point=24 h; cultivar=Merrillii; age=one year
+SRR18320949	TG_TREAT_N_GR24	GR24 / 24 h	Condition=GR24 / 24 h; tissue=Leaf; treatment=GR24; time_point=24 h; cultivar=Merrillii; age=one year
+SRR18320950	TG_TREAT_N_GR24	Nitrogen deposition + GR24 / 24 h	Condition=Nitrogen deposition + GR24 / 24 h; tissue=Leaf; treatment=Nitrogen deposition + GR24; time_point=24 h; cultivar=Merrillii; age=one year
+SRR18320951	TG_TREAT_N_GR24	GR24 / 24 h	Condition=GR24 / 24 h; tissue=Leaf; treatment=GR24; time_point=24 h; cultivar=Merrillii; age=one year
+SRR18320952	TG_TREAT_N_GR24	Nitrogen deposition + GR24 / 72 h	Condition=Nitrogen deposition + GR24 / 72 h; tissue=Leaf; treatment=Nitrogen deposition + GR24; time_point=72 h; cultivar=Merrillii; age=one year
+SRR18320953	TG_TREAT_N_GR24	Nitrogen deposition + GR24 / 72 h	Condition=Nitrogen deposition + GR24 / 72 h; tissue=Leaf; treatment=Nitrogen deposition + GR24; time_point=72 h; cultivar=Merrillii; age=one year
+SRR18320954	TG_TREAT_N_GR24	GR24 / 72 h	Condition=GR24 / 72 h; tissue=Leaf; treatment=GR24; time_point=72 h; cultivar=Merrillii; age=one year
+SRR18320955	TG_TREAT_N_GR24	GR24 / 72 h	Condition=GR24 / 72 h; tissue=Leaf; treatment=GR24; time_point=72 h; cultivar=Merrillii; age=one year
+SRR18320956	TG_TREAT_N_GR24	GR24 / 72 h	Condition=GR24 / 72 h; tissue=Leaf; treatment=GR24; time_point=72 h; cultivar=Merrillii; age=one year
+SRR18320957	TG_TREAT_N_GR24	Nitrogen deposition / 72 h	Condition=Nitrogen deposition / 72 h; tissue=Leaf; treatment=Nitrogen deposition; time_point=72 h; cultivar=Merrillii; age=one year
+SRR18320958	TG_TREAT_N_GR24	Nitrogen deposition / 72 h	Condition=Nitrogen deposition / 72 h; tissue=Leaf; treatment=Nitrogen deposition; time_point=72 h; cultivar=Merrillii; age=one year
+SRR18320959	TG_TREAT_N_GR24	Nitrogen deposition / 72 h	Condition=Nitrogen deposition / 72 h; tissue=Leaf; treatment=Nitrogen deposition; time_point=72 h; cultivar=Merrillii; age=one year
+SRR18320960	TG_TREAT_N_GR24	Nitrogen deposition + GR24 / 24 h	Condition=Nitrogen deposition + GR24 / 24 h; tissue=Leaf; treatment=Nitrogen deposition + GR24; time_point=24 h; cultivar=Merrillii; age=one year
+SRR18320961	TG_TREAT_N_GR24	Nitrogen deposition + GR24 / 24 h	Condition=Nitrogen deposition + GR24 / 24 h; tissue=Leaf; treatment=Nitrogen deposition + GR24; time_point=24 h; cultivar=Merrillii; age=one year
+SRR18320962	TG_TREAT_N_GR24	Control	Condition=Control; tissue=Leaf; condition=Control; cultivar=Merrillii; age=one year
+SRR18320963	TG_TREAT_N_GR24	Control	Condition=Control; tissue=Leaf; condition=Control; cultivar=Merrillii; age=one year
+SRR23105320	TG_STRESS_DROUGHT	Drought 60 d	Condition=Drought 60 d; tissue=Seedling; condition=Treatment; treatment=Drought; treatment_level=D60
+SRR23105321	TG_STRESS_DROUGHT	Drought 60 d	Condition=Drought 60 d; tissue=Seedling; condition=Treatment; treatment=Drought; treatment_level=D60
+SRR23105322	TG_STRESS_DROUGHT	Drought 60 d	Condition=Drought 60 d; tissue=Seedling; condition=Treatment; treatment=Drought; treatment_level=D60
+SRR23105323	TG_STRESS_DROUGHT	Drought 40 d	Condition=Drought 40 d; tissue=Seedling; condition=Treatment; treatment=Drought; treatment_level=D40
+SRR23105324	TG_STRESS_DROUGHT	Drought 40 d	Condition=Drought 40 d; tissue=Seedling; condition=Treatment; treatment=Drought; treatment_level=D40
+SRR23105325	TG_STRESS_DROUGHT	Drought 40 d	Condition=Drought 40 d; tissue=Seedling; condition=Treatment; treatment=Drought; treatment_level=D40
+SRR23105326	TG_STRESS_DROUGHT	Control	Condition=Control; tissue=Seedling; condition=Control
+SRR23105328	TG_STRESS_DROUGHT	Control	Condition=Control; tissue=Seedling; condition=Control
+SRR8113476	TG_COMP_TAXACEAE	Replicate group	Condition=Replicate group; condition=Non-taxol-producing tree
+SRR8113477	TG_COMP_TAXACEAE	Replicate group	Condition=Replicate group; condition=Non-taxol-producing tree
+SRR8113478	TG_COMP_TAXACEAE	Replicate group	Condition=Replicate group; condition=Non-taxol-producing tree
+XBZ1_1	TG_DEV_MICROSPORE	Stage 1	Condition=Stage 1; tissue=Male cone; development_stage=Stage 1; sex=Male
+XBZ1_2	TG_DEV_MICROSPORE	Stage 1	Condition=Stage 1; tissue=Male cone; development_stage=Stage 1; sex=Male
+XBZ1_3	TG_DEV_MICROSPORE	Stage 1	Condition=Stage 1; tissue=Male cone; development_stage=Stage 1; sex=Male
+XBZ2_1	TG_DEV_MICROSPORE	Stage 2	Condition=Stage 2; tissue=Male cone; development_stage=Stage 2; sex=Male
+XBZ2_2	TG_DEV_MICROSPORE	Stage 2	Condition=Stage 2; tissue=Male cone; development_stage=Stage 2; sex=Male
+XBZ2_3	TG_DEV_MICROSPORE	Stage 2	Condition=Stage 2; tissue=Male cone; development_stage=Stage 2; sex=Male
+XBZ3_1	TG_DEV_MICROSPORE	Stage 3	Condition=Stage 3; tissue=Male cone; development_stage=Stage 3; sex=Male
+XBZ3_2	TG_DEV_MICROSPORE	Stage 3	Condition=Stage 3; tissue=Male cone; development_stage=Stage 3; sex=Male
+XBZ3_3	TG_DEV_MICROSPORE	Stage 3	Condition=Stage 3; tissue=Male cone; development_stage=Stage 3; sex=Male
+XBZ4_1	TG_DEV_MICROSPORE	Stage 4	Condition=Stage 4; tissue=Male cone; development_stage=Stage 4; sex=Male
+XBZ4_2	TG_DEV_MICROSPORE	Stage 4	Condition=Stage 4; tissue=Male cone; development_stage=Stage 4; sex=Male
+XBZ4_3	TG_DEV_MICROSPORE	Stage 4	Condition=Stage 4; tissue=Male cone; development_stage=Stage 4; sex=Male
+XBZ5_1	TG_DEV_MICROSPORE	Stage 5	Condition=Stage 5; tissue=Male cone; development_stage=Stage 5; sex=Male
+XBZ5_2	TG_DEV_MICROSPORE	Stage 5	Condition=Stage 5; tissue=Male cone; development_stage=Stage 5; sex=Male
+XBZ5_3	TG_DEV_MICROSPORE	Stage 5	Condition=Stage 5; tissue=Male cone; development_stage=Stage 5; sex=Male
+XBZ6_1	TG_DEV_MICROSPORE	Stage 6	Condition=Stage 6; tissue=Male cone; development_stage=Stage 6; sex=Male
+XBZ6_2	TG_DEV_MICROSPORE	Stage 6	Condition=Stage 6; tissue=Male cone; development_stage=Stage 6; sex=Male
+XBZ6_3	TG_DEV_MICROSPORE	Stage 6	Condition=Stage 6; tissue=Male cone; development_stage=Stage 6; sex=Male
+XFRNA10_RRAS21801-V	TG_DEV_SEED_KERNEL	8 month	Condition=8 month; tissue=Seed kernel; development_stage=8 month
+XFRNA11_RRAS21802-V	TG_DEV_SEED_KERNEL	8 month	Condition=8 month; tissue=Seed kernel; development_stage=8 month
+XFRNA12_RRAS21803-V	TG_DEV_SEED_KERNEL	8 month	Condition=8 month; tissue=Seed kernel; development_stage=8 month
+XFRNA13_RRAS21804-V	TG_DEV_SEED_KERNEL	9 month	Condition=9 month; tissue=Seed kernel; development_stage=9 month
+XFRNA14_RRAS21805-V	TG_DEV_SEED_KERNEL	9 month	Condition=9 month; tissue=Seed kernel; development_stage=9 month
+XFRNA15_RRAS21806-V	TG_DEV_SEED_KERNEL	9 month	Condition=9 month; tissue=Seed kernel; development_stage=9 month
+XFRNA4_RRAS21795-V	TG_DEV_SEED_KERNEL	6 month	Condition=6 month; tissue=Seed kernel; development_stage=6 month
+XFRNA5_RRAS21796-V	TG_DEV_SEED_KERNEL	6 month	Condition=6 month; tissue=Seed kernel; development_stage=6 month
+XFRNA6_RRAS21797-V	TG_DEV_SEED_KERNEL	6 month	Condition=6 month; tissue=Seed kernel; development_stage=6 month
+XFRNA7_RRAS21798-V	TG_DEV_SEED_KERNEL	7 month	Condition=7 month; tissue=Seed kernel; development_stage=7 month
+XFRNA8_RRAS21799-V	TG_DEV_SEED_KERNEL	7 month	Condition=7 month; tissue=Seed kernel; development_stage=7 month
+XFRNA9_RRAS21800-V	TG_DEV_SEED_KERNEL	7 month	Condition=7 month; tissue=Seed kernel; development_stage=7 month
+ZZ10_1	TG_DEV_MEGASPORE	Stage 10	Condition=Stage 10; tissue=Female cone; development_stage=Stage 10; sex=Female
+ZZ10_2	TG_DEV_MEGASPORE	Stage 10	Condition=Stage 10; tissue=Female cone; development_stage=Stage 10; sex=Female
+ZZ10_3	TG_DEV_MEGASPORE	Stage 10	Condition=Stage 10; tissue=Female cone; development_stage=Stage 10; sex=Female
+ZZ1_1	TG_DEV_MEGASPORE	Stage 1	Condition=Stage 1; tissue=Female cone; development_stage=Stage 1; sex=Female
+ZZ1_2	TG_DEV_MEGASPORE	Stage 1	Condition=Stage 1; tissue=Female cone; development_stage=Stage 1; sex=Female
+ZZ1_3	TG_DEV_MEGASPORE	Stage 1	Condition=Stage 1; tissue=Female cone; development_stage=Stage 1; sex=Female
+ZZ2_1	TG_DEV_MEGASPORE	Stage 2	Condition=Stage 2; tissue=Female cone; development_stage=Stage 2; sex=Female
+ZZ2_2	TG_DEV_MEGASPORE	Stage 2	Condition=Stage 2; tissue=Female cone; development_stage=Stage 2; sex=Female
+ZZ2_3	TG_DEV_MEGASPORE	Stage 2	Condition=Stage 2; tissue=Female cone; development_stage=Stage 2; sex=Female
+ZZ3_1	TG_DEV_MEGASPORE	Stage 3	Condition=Stage 3; tissue=Female cone; development_stage=Stage 3; sex=Female
+ZZ3_2	TG_DEV_MEGASPORE	Stage 3	Condition=Stage 3; tissue=Female cone; development_stage=Stage 3; sex=Female
+ZZ3_3	TG_DEV_MEGASPORE	Stage 3	Condition=Stage 3; tissue=Female cone; development_stage=Stage 3; sex=Female
+ZZ4_1	TG_DEV_MEGASPORE	Stage 4	Condition=Stage 4; tissue=Female cone; development_stage=Stage 4; sex=Female
+ZZ4_2	TG_DEV_MEGASPORE	Stage 4	Condition=Stage 4; tissue=Female cone; development_stage=Stage 4; sex=Female
+ZZ4_3	TG_DEV_MEGASPORE	Stage 4	Condition=Stage 4; tissue=Female cone; development_stage=Stage 4; sex=Female
+ZZ5_1	TG_DEV_MEGASPORE	Stage 5	Condition=Stage 5; tissue=Female cone; development_stage=Stage 5; sex=Female
+ZZ5_2	TG_DEV_MEGASPORE	Stage 5	Condition=Stage 5; tissue=Female cone; development_stage=Stage 5; sex=Female
+ZZ5_3	TG_DEV_MEGASPORE	Stage 5	Condition=Stage 5; tissue=Female cone; development_stage=Stage 5; sex=Female
+ZZ6_1	TG_DEV_MEGASPORE	Stage 6	Condition=Stage 6; tissue=Female cone; development_stage=Stage 6; sex=Female
+ZZ6_2	TG_DEV_MEGASPORE	Stage 6	Condition=Stage 6; tissue=Female cone; development_stage=Stage 6; sex=Female
+ZZ6_3	TG_DEV_MEGASPORE	Stage 6	Condition=Stage 6; tissue=Female cone; development_stage=Stage 6; sex=Female
+ZZ7_1	TG_DEV_MEGASPORE	Stage 7	Condition=Stage 7; tissue=Female cone; development_stage=Stage 7; sex=Female
+ZZ7_2	TG_DEV_MEGASPORE	Stage 7	Condition=Stage 7; tissue=Female cone; development_stage=Stage 7; sex=Female
+ZZ7_3	TG_DEV_MEGASPORE	Stage 7	Condition=Stage 7; tissue=Female cone; development_stage=Stage 7; sex=Female
+ZZ8_1	TG_DEV_MEGASPORE	Stage 8	Condition=Stage 8; tissue=Female cone; development_stage=Stage 8; sex=Female
+ZZ8_2	TG_DEV_MEGASPORE	Stage 8	Condition=Stage 8; tissue=Female cone; development_stage=Stage 8; sex=Female
+ZZ8_3	TG_DEV_MEGASPORE	Stage 8	Condition=Stage 8; tissue=Female cone; development_stage=Stage 8; sex=Female
+ZZ9_1	TG_DEV_MEGASPORE	Stage 9	Condition=Stage 9; tissue=Female cone; development_stage=Stage 9; sex=Female
+ZZ9_2	TG_DEV_MEGASPORE	Stage 9	Condition=Stage 9; tissue=Female cone; development_stage=Stage 9; sex=Female
+ZZ9_3	TG_DEV_MEGASPORE	Stage 9	Condition=Stage 9; tissue=Female cone; development_stage=Stage 9; sex=Female
+gen	TG_TISSUE_PANEL	Root	Condition=Root; tissue=Root
+jing	TG_TISSUE_PANEL	Stem	Condition=Stem; tissue=Stem
+qingguo	TG_TISSUE_PANEL	Young fruit	Condition=Young fruit; tissue=Young fruit
+qingpi	TG_TISSUE_PANEL	Seed coat (green peel)	Condition=Seed coat (green peel); tissue=Seed coat (green peel)
+ye	TG_TISSUE_PANEL	Leaf	Condition=Leaf; tissue=Leaf
+zhongke	TG_TISSUE_PANEL	Seed shell	Condition=Seed shell; tissue=Seed shell
+zhongren	TG_TISSUE_PANEL	Kernel	Condition=Kernel; tissue=Kernel

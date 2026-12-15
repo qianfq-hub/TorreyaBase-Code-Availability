@@ -1,4 +1,4 @@
-"""Main A/B and Supplementary S1 QC/alignment panels."""
+"""Sequencing quality and alignment rates (Fig. 4a,b and Supplementary Fig. S2)."""
 import argparse
 import numpy as np
 import pandas as pd
@@ -49,7 +49,7 @@ def global_plot(q, columns, labels, colors, title, ylabel, stem, out, ymin, viol
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--qc", required=True, help="QC CSV indexed by sample ID")
-    p.add_argument("--metadata", required=True, help="sample_metadata_checked.tsv")
+    p.add_argument("--metadata", required=True, help="RNAseq_analysis_groups.tsv")
     p.add_argument("--outdir", required=True)
     a = p.parse_args()
     q = pd.read_csv(a.qc, index_col=0)

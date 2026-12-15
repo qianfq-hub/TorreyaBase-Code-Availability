@@ -2,7 +2,7 @@
 
 This module contains scripts for reproducing the RNA-seq data quality assessment, expression-level analyses, sample reproducibility assessment, and expression correlation visualizations used in TorreyaBase.
 
-The scripts generate figures and summary statistics for 114 RNA-seq samples across nine datasets.
+The analysis covers 114 RNA-seq samples grouped into nine datasets. The scripts generate figures and summary statistics for RNA-seq quality assessment and gene expression analysis.
 
 This module focuses on downstream quality assessment and expression analysis. The upstream RNA-seq processing workflow is documented separately in `04_RNAseq_Processing_Pipeline/`.
 
@@ -22,25 +22,25 @@ The analysis uses nine predefined dataset categories:
 
 | Dataset ID | Description |
 |---|---|
-| `TG_DEV_MICROSPORE` | Microspore / pollen |
-| `TG_DEV_MEGASPORE` | Megaspore development |
-| `TG_DEV_FRUIT` | Seed kernel development |
+| `TG_DEV_MICROSPORE` | Male cone / pollen |
+| `TG_DEV_MEGASPORE` | Female cone development |
+| `TG_DEV_SEED_KERNEL` | Seed kernel development |
 | `TG_TISSUE_PANEL` | Tissue panel |
 | `TG_PHENO_YELLOW_GREEN` | Yellow / green leaves |
-| `TG_TREAT_ETHYLENE` | Aril development (DASP) |
+| `TG_TREAT_ETHYLENE` | Ethylene treatment |
 | `TG_TREAT_N_GR24` | Nitrogen / GR24 |
 | `TG_STRESS_DROUGHT` | Drought |
 | `TG_COMP_TAXACEAE` | Comparative-study samples |
 
-The sample metadata file is used to assign each expression column to its corresponding dataset and experimental condition.
+The analysis groups file assigns each expression column to a dataset and an experimental condition.
+In the ethylene treatment dataset, samples are grouped by sampling time (96 and 141 DASP), with three biological replicates per time point.
 
 ## 3. Input Data
 
-Use the following three inputs. The TPM matrix and QC metrics are in the companion `TorreyaBase_Data_Availability` release:
+Use `input/RNAseq_analysis_groups.tsv` from this module and two files from the companion data release:
 
 - `02_Transcriptomics/gene_tpm_matrix.csv`
 - `05_Technical_Validation/02_Transcriptome_Quality/RNAseq_QC_summary_114.csv`
-- `input/sample_metadata_checked.tsv` (included in this code module)
 
 ### 3.1 Gene expression matrix
 
@@ -54,18 +54,20 @@ A CSV file containing gene-level TPM values.
 
 For the current TorreyaBase dataset, the expression matrix contains 46,762 genes and 114 samples.
 
-### 3.2 Sample metadata
+### 3.2 RNA-seq analysis groups
 
-A tab-delimited metadata file, such as `sample_metadata_checked.tsv`.
-
-Required columns:
+The file `input/RNAseq_analysis_groups.tsv` contains the grouping
+information for the 114 RNA-seq samples used in the analyses.
 
 | Column | Description |
 |---|---|
 | `expression_column` | Sample identifier matching the expression matrix |
-| `dataset_id` | One of the nine predefined dataset identifiers |
-| `Condition_key` | Condition identifier used for grouping biological replicates |
-| `Condition` | Experimental condition label |
+| `dataset_id` | Identifier of the experimental dataset |
+| `Condition` | Experimental condition or developmental stage |
+| `Condition_key` | Grouping identifier for biological replicates within each dataset |
+
+Sample metadata and available accession numbers are provided in
+`RNAseq_sample_metadata.xlsx` in the companion data release.
 
 ### 3.3 RNA-seq quality-control metrics
 
@@ -190,7 +192,7 @@ Run the following commands from the `03_RNAseq_Quality_Validation` directory.
 ```bash
 python plot_qc.py \
   --qc /path/to/RNAseq_QC_summary_114.csv \
-  --metadata input/sample_metadata_checked.tsv \
+  --metadata input/RNAseq_analysis_groups.tsv \
   --outdir /path/to/output/qc
 ```
 
@@ -199,7 +201,7 @@ python plot_qc.py \
 ```bash
 python plot_expression_pca.py \
   --tpm /path/to/gene_tpm_matrix.csv \
-  --metadata input/sample_metadata_checked.tsv \
+  --metadata input/RNAseq_analysis_groups.tsv \
   --outdir /path/to/output/expression_pca
 ```
 
@@ -208,7 +210,7 @@ python plot_expression_pca.py \
 ```bash
 python plot_replicates.py \
   --tpm /path/to/gene_tpm_matrix.csv \
-  --metadata input/sample_metadata_checked.tsv \
+  --metadata input/RNAseq_analysis_groups.tsv \
   --outdir /path/to/output/replicate_agreement
 ```
 
@@ -217,7 +219,7 @@ python plot_replicates.py \
 ```bash
 Rscript plot_heatmaps.R \
   /path/to/gene_tpm_matrix.csv \
-  input/sample_metadata_checked.tsv \
+  input/RNAseq_analysis_groups.tsv \
   /path/to/output/heatmaps
 ```
 
@@ -276,12 +278,12 @@ It records the sample number, genes used, and correlation statistics for each da
 03_RNAseq_Quality_Validation/
 ├── README.md
 ├── common.py
+├── input/
+│   └── RNAseq_analysis_groups.tsv
 ├── plot_qc.py
 ├── plot_expression_pca.py
 ├── plot_replicates.py
-├── plot_heatmaps.R
-└── input/
-    └── sample_metadata_checked.tsv
+└── plot_heatmaps.R
 ```
 
 ## 9. Reproducibility Notes
